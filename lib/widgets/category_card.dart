@@ -43,11 +43,8 @@ class CategoryCard extends StatelessWidget {
                 const SizedBox(height: 4.0),
                 Text(
                   subtitle,
-                  style: TextStyle(
-                    fontSize: 12.0,
-                    color: Colors.grey.shade800,
-                  ),
-                   maxLines: 2,
+                  style: TextStyle(fontSize: 12.0, color: Colors.grey.shade800),
+                  maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                 ),
               ],
@@ -56,11 +53,11 @@ class CategoryCard extends StatelessWidget {
               alignment: Alignment.bottomRight,
               child: Image.network(
                 imageUrl,
-                height: 80,
-                width: 80,
+                height: 118,
+                width: 120,
                 fit: BoxFit.contain,
                 errorBuilder: (context, error, stackTrace) {
-                  return const Icon(Icons.image, size: 80);
+                  return const Icon(Icons.image, size: 120);
                 },
               ),
             ),

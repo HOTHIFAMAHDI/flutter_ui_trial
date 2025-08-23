@@ -7,7 +7,7 @@ class SpecialOffersCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.fromLTRB(8.0, 0, 8.0, 8.0),
-      child: Container(
+      child: SizedBox(
         height: 100,
         child: Card(
           elevation: 4,
